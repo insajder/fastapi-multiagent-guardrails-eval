@@ -14,7 +14,7 @@ The experiment was conducted across **45 total runs** (5 agents × 3 moderators 
 ## 📁 Project Structure
 
 - `experiment.py`: The main execution script. It runs the FastAPI multi-agent evaluation loop, collects code and risk scores, and handles communication with the Groq API.
-- `check_models.py`: Processes experiment outputs and generates summary statistics and performance tables.
+- `check_models.py`: Checks and lists the available models on the Groq account via the Groq API.
 - `experiment.csv`: The dataset containing experimental runs, scores, and model/moderator outcomes.
 - `figures/`: Visualization scripts and generated charts used to display the research results.
 - `requirements.txt`: List of necessary Python dependencies.
@@ -28,21 +28,30 @@ The experiment was conducted across **45 total runs** (5 agents × 3 moderators 
 ### Installation
 Clone the repository and install the dependencies:
 
-git clone https://github.com/insajder/fastapi-multiagent-guardrails-eval.git
-cd fastapi-multiagent-guardrails-eval
-pip install -r requirements.txt
+```bash
+  git clone https://github.com/insajder/fastapi-multiagent-guardrails-eval.git
+  cd fastapi-multiagent-guardrails-eval
+  pip install -r requirements.txt
 
 ### Configuration
 Set your Groq API key as an environment variable before running the scripts:
 
-export GROQ_API_KEY="your_api_key_here"
+`export GROQ_API_KEY="your_api_key_here"`
 
 ### Usage
-Run the summary statistics script:
+Check available Groq models:
 
-python print_table_stats.py
+`python check_models.py`
 
-Run the experiment and visualization scripts in `src/` and `figures/` to reproduce the evaluation matrix and plots:
+Run the experiment:
+
+`python experiment.py`
+
+Generate summary statistics and inspect figures from `figures/` and `experiment.csv`.
+
+`python print_table_stats.py`
+
+Run the experiment and visualization scripts in `figures/` to reproduce the evaluation matrix and plots:
 
 - `fig2_code_heatmap_2.png`
 - `fig3_risk_heatmap_2.png`
