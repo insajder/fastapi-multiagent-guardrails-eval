@@ -13,12 +13,11 @@ The experiment was conducted across **45 total runs** (5 agents × 3 moderators 
 
 ## 📁 Project Structure
 
-- `src/`: Core Python scripts for running the multi-agent FastAPI benchmark via Groq API, evaluating structural validity, and logging moderator risk scores.
-- `config/`: Configuration files defining agent models, moderator prompts, and experimental parameters.
-- `data/`: Raw execution logs and aggregated experiment matrices (e.g., `experiment_comprehensive_matrix.csv`).
-- `print_table_stats.py`: Generates aggregated mean and standard deviation summary tables grouped by agent model and security moderator.
-- `figures/`: Visualization scripts and generated charts (`fig2_code_heatmap_2.png`, `fig3_risk_heatmap_2.png`, `fig4_agent_performance_bars_2.png`, `fig5_moderator_boxplot_2.png`, `fig6_scatter_2.png`, `fig7a_code_iteration_stability_2.png`, `fig7b_risk_iteration_stability_2.png`).
-- `requirements.txt`: List of necessary Python dependencies (`groq`, `matplotlib`, `pandas`).
+- `experiment.py`: The main execution script. It runs the FastAPI multi-agent evaluation loop, collects code and risk scores, and handles communication with the Groq API.
+- `check_models.py`: Processes experiment outputs and generates summary statistics and performance tables.
+- `experiment.csv`: The dataset containing experimental runs, scores, and model/moderator outcomes.
+- `figures/`: Visualization scripts and generated charts used to display the research results.
+- `requirements.txt`: List of necessary Python dependencies.
 
 ## 🚀 Getting Started
 
