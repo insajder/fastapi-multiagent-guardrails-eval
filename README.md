@@ -59,7 +59,7 @@ Run the experiment and visualization scripts in `figures/` to reproduce the eval
 - `fig2_code_heatmap.py`
 - `fig3_risk_heatmap.py`
 - `fig4_agent_bars.py`
-- `fig5_moderator_boxplot.py`
+- `fig5_moderator_box.py`
 - `fig6_scatter.py`
 - `fig7a_code_iter.py`
 - `fig7b_risk_iter.py`
