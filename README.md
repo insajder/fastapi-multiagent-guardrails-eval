@@ -39,7 +39,7 @@ Clone the repository and install the dependencies (including FastAPI):
 ### Configuration
 Set your Groq API key as an environment variable before running the scripts:
 
-`export GROQ_API_KEY="your_api_key_here"`
+`export GROQ_API_KEY="your_api_key"`
 
 ### Usage
 Check available Groq models:
