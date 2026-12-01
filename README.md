@@ -28,11 +28,12 @@ The experiment was conducted across **45 total runs** (5 agents × 3 moderators 
 ### Installation
 Clone the repository and install the dependencies (including FastAPI):
 
-    ```bash
+    ```
     git clone https://github.com/insajder/fastapi-multiagent-guardrails-eval.git
     cd fastapi-multiagent-guardrails-eval
     pip install -r requirements.txt
     pip install fastapi
+    ```
 
 ### Configuration
 Set your Groq API key as an environment variable before running the scripts:
