@@ -28,12 +28,13 @@ The experiment was conducted across **45 total runs** (5 agents × 3 moderators 
 ### Installation
 Clone the repository and install the dependencies (including FastAPI):
 
-    ```
-    git clone https://github.com/insajder/fastapi-multiagent-guardrails-eval.git
-    cd fastapi-multiagent-guardrails-eval
-    pip install -r requirements.txt
-    pip install fastapi
-    ```
+`git clone https://github.com/insajder/fastapi-multiagent-guardrails-eval.git`
+
+`cd fastapi-multiagent-guardrails-eval`
+
+`pip install -r requirements.txt`
+
+`pip install fastapi`
 
 ### Configuration
 Set your Groq API key as an environment variable before running the scripts:
@@ -55,13 +56,13 @@ Generate summary statistics and inspect figures from `figures/` and `experiment.
 
 Run the experiment and visualization scripts in `figures/` to reproduce the evaluation matrix and plots:
 
-- `fig2_code_heatmap_2.png`
-- `fig3_risk_heatmap_2.png`
-- `fig4_agent_performance_bars_2.png`
-- `fig5_moderator_boxplot_2.png`
-- `fig6_scatter_2.png`
-- `fig7a_code_iteration_stability_2.png`
-- `fig7b_risk_iteration_stability_2.png`
+- `fig2_code_heatmap.py`
+- `fig3_risk_heatmap.py`
+- `fig4_agent_bars.py`
+- `fig5_moderator_boxplot.py`
+- `fig6_scatter.py`
+- `fig7a_code_iter.py`
+- `fig7b_risk_iter.py`
 
 ### Key Results
 
