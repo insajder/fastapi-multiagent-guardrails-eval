@@ -18,7 +18,7 @@ The experiment was conducted across **45 total runs** (5 agents × 3 moderators 
 - `print_table_stats.py`: Computes summary statistics (mean and standard deviation) grouped by `Agent_Alias` and `Moderator_Alias` from `experiment.csv`.
 - `experiment.csv`: The dataset containing experimental runs, scores, reasoning length, moderator verdicts, and generated code snippets.
 - `figures/`: Visualization scripts and generated charts used to display the research results.
-- `requirements.txt`: Minimal list of direct Python dependencies (`groq`, `fastapi`, `pandas`).
+- `requirements.txt`: Minimal list of direct Python dependencies.
 
 ## 🚀 Getting Started
 
